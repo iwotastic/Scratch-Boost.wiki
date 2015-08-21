@@ -35,10 +35,6 @@ Saves the local variable named `variable` with a value of `value`.
 Deletes the local variable named `variable`.
 ## Miscellaneous
 All the blocks I couldn't find a place for.
-###### `when countdown goes off`
-Executed when the number of seconds from the `set countdown to () secs` block reaches `0`.
-###### `set countdown to (seconds) secs`
-Sets the countdown to `seconds` seconds and starts the countdown.
 ###### `if <bool> then [true] else [false]`
 Returns `true` if `bool` is true or `false`.
 ######  `(x) [compare] (y)`
